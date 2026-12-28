@@ -90,7 +90,8 @@ That split is deliberate. Work taught me how software survives in production. My
 | **🎮 GameStore** · [API](https://github.com/Robotbino/gameStore-backend) · [UI](https://github.com/Robotbino/gameStore) | Full-stack game store with a simulated checkout, rewards and an admin portal |
 | **👔 Employee Manager** · [API](https://github.com/Robotbino/EmployeeManager-Application) · [UI](https://github.com/Robotbino/EmployeeManager-Application-Frontend) | Spring Boot API and Angular client with JWT auth across the seam |
 | **🃏 Code Pairs** · [Repo](https://github.com/Robotbino/CodePairs) · [Live](https://codepairsgame.netlify.app/) | Memory game on Angular Signals, with combo scoring and ranks from S to C |
-| **🌌 Personal Portfolio** · [Repo](https://github.com/Robotbino/PorfolioWebsite) · [Live](https://binohlongwana.netlify.app/) | One looping scroll over a WebGL aurora and star map, no router, 15 ADRs |
+| **🌌 Personal Portfolio** · [Repo](https://github.com/Robotbino/PortfolioWebsite) · [Live](https://binohlongwana.netlify.app/) | One looping scroll over a WebGL aurora and star map, no router, 15 ADRs |
+| **🧭 Permitted Paths** · [Repo](https://github.com/Robotbino/permitted-paths) · [Live](https://robotbino.github.io/permitted-paths/) | Interactive course on graph engineering for agents: nodes, edges, state and gates. Static HTML/JS, no build step |
 
 ---
 
@@ -117,7 +118,7 @@ Started as a React UI exercise. I kept asking what an actual store needs behind 
 
 🔗 [Backend](https://github.com/Robotbino/gameStore-backend) · [Frontend](https://github.com/Robotbino/gameStore) · In-repo handbook: [API side](https://github.com/Robotbino/gameStore-backend/tree/main/docs) · [UI side](https://github.com/Robotbino/gameStore/tree/main/docs)
 
-<details open>
+<details>
 <summary><b>Engineering notes: checkout, auth, schema, tests</b></summary>
 
 - **Checkout that respects money, even fake money.** One transaction snapshots each line's title and price, grants ownership and returns a `DEMO-` receipt. The rewards ledger (earn 10 points per R1, redeem 100 points for R1 off) is always recomputed on the server. Card, Stripe and Payflex are all simulated: card details never leave the browser, and a card number ending in 0002 is declined locally so the failure path can be exercised.
@@ -195,10 +196,10 @@ I didn't want a résumé with a nav bar. Boring. This one is a single continuous
   <img src="https://img.shields.io/badge/OGL_(WebGL)-000000?style=flat-square&logo=webgl&logoColor=white" alt="OGL WebGL" />
   <img src="https://img.shields.io/badge/GLSL-5586A4?style=flat-square&logo=opengl&logoColor=white" alt="GLSL" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS3" />
-  <a href="https://github.com/Robotbino/PorfolioWebsite/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Robotbino/PorfolioWebsite/ci.yml?branch=main&style=flat-square&label=CI&logo=githubactions&logoColor=white" alt="Portfolio CI status" /></a>
+  <a href="https://github.com/Robotbino/PortfolioWebsite/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Robotbino/PortfolioWebsite/ci.yml?branch=main&style=flat-square&label=CI&logo=githubactions&logoColor=white" alt="Portfolio CI status" /></a>
 </p>
 
-🔗 [Repository](https://github.com/Robotbino/PorfolioWebsite) · [Live Demo](https://binohlongwana.netlify.app/) · [ADRs](https://github.com/Robotbino/PorfolioWebsite/tree/main/docs/adr)
+🔗 [Repository](https://github.com/Robotbino/PortfolioWebsite) · [Live Demo](https://binohlongwana.netlify.app/) · [ADRs](https://github.com/Robotbino/PortfolioWebsite/tree/main/docs/adr)
 
 <details>
 <summary><b>Engineering notes: the loop, the frame pulse, the dependency diet</b></summary>
